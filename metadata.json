@@ -1,0 +1,6 @@
+{
+  "name": "Padel Universal — AI Консультант",
+  "description": "Спортивный AI-консультант по паделу на базе Gemini для платформы Padel Universal с предпросмотром встроенного чата и виджета.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
