@@ -37,6 +37,10 @@ export default defineConfig(() => {
       },
     },
     server: {
+      allowedHosts: process.env.VITE_ALLOWED_HOSTS
+        ?.split(',')
+        .map((host) => host.trim())
+        .filter(Boolean),
       hmr: process.env.DISABLE_HMR !== 'true',
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
